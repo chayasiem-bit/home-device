@@ -118,7 +118,8 @@
   .todo li{display:flex;gap:10px;align-items:flex-start}
   .todo .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;margin-top:.55em}
   .path{font-family:var(--font-mono);font-size:14px;background:var(--surface-2);
-    border:1px solid var(--line);border-radius:7px;padding:1px 6px;white-space:nowrap}
+    border:1px solid var(--line);border-radius:7px;padding:1px 6px;
+    -webkit-box-decoration-break:clone;box-decoration-break:clone}
   .seen{margin-top:12px;font-size:15px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
   .seen .ico{color:var(--muted);margin-top:.15em}
 
@@ -170,7 +171,7 @@
     <div class="what">
       <div><svg class="ico"><use href="#i-block"/></svg><span><b>No more new apps.</b> The Play Store is removed, so nothing new can be installed.</span></div>
       <div><svg class="ico"><use href="#i-lock"/></svg><span><b>It stays that way.</b> The settings are locked so they can’t be switched back on from the phone.</span></div>
-      <div><svg class="ico"><use href="#i-refresh"/></svg><span><b>Apps still get updates.</b> The apps already on the phone can be kept up to date without the store.</span></div>
+      <div><svg class="ico"><use href="#i-refresh"/></svg><span><b>Your apps stay.</b> The apps already on the phone keep working. Keeping them updated without the store is on the way; for now they don’t update.</span></div>
     </div>
   </header>
 
@@ -179,7 +180,7 @@
       <svg class="ico"><use href="#i-warn"/></svg>
       <div>
         <h3>This is meant to be permanent</h3>
-        <p>Once it’s set up, the app store cannot be switched back on from the phone itself. Only a person who knows the <b>operator passphrase</b> can undo it (see the last section). Make sure that’s what you want before you start.</p>
+        <p>Once it’s set up, the app store can’t be switched back on from the phone, and no new apps can be added. Only the person who gave you Home Device can remove it, with their release code (see the last section). Make sure that’s what you want before you start.</p>
       </div>
     </div>
   </section>
@@ -191,7 +192,8 @@
         <li><svg class="ico"><use href="#i-check"/></svg><span>The phone, charged, with <b>Wi-Fi turned on</b> and connected.</span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span>About <b>20 quiet minutes</b>.</span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span>The <b>Google account email and password</b> used on the phone (you’ll sign out and back in).</span></li>
-        <li><svg class="ico"><use href="#i-check"/></svg><span>The <b>app file</b> and the <b>operator passphrase</b> from whoever gave you this guide. (Getting the file onto the phone is Step&nbsp;1 — no browser needed.)</span></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><span>The <b>app file</b> from whoever gave you this guide. (Getting the file onto the phone is Step&nbsp;1 — no browser needed.)</span></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><span><b>Every app you’ll need, already installed</b> and checked with your setup person. Nothing new can be added after setup.</span></li>
       </ul>
       <div class="note warn" style="margin-top:16px">
         <svg class="ico"><use href="#i-warn"/></svg>
@@ -217,6 +219,7 @@
         <span class="tag easy">Easiest</span>
         <h3>Brand-new or reset phone</h3>
         <p>On the very first welcome screen, tap the screen 6 times and scan the QR code your setup person gives you. The phone does the rest. Then skip to <b>Step 7</b>.</p>
+        <p style="color:var(--muted);font-size:15px;margin-top:8px">A phone set up this way keeps only the apps it came with, because nothing new can be added afterwards.</p>
       </div>
       <div class="card way">
         <span class="tag std">Most phones</span>
@@ -370,8 +373,9 @@
       <div style="display:flex;gap:12px;align-items:flex-start">
         <svg class="ico" style="color:var(--accent);margin-top:.15em"><use href="#i-key"/></svg>
         <div>
-          <p>Open <b>Home Device</b>, tap <b>Release device (operator)</b>, type the <b>operator passphrase</b>, and tap <b>Release</b>. The lock lifts and the phone goes back to normal.</p>
-          <p style="color:var(--muted);font-size:15px;margin-top:8px">Without that passphrase it can’t be undone from the phone — that’s the point of it.</p>
+          <p>Ask the person who gave you Home Device, and bring them the phone. They enter their <b>release code</b>: the lock lifts, the Play Store comes back, and nothing on the phone is deleted.</p>
+          <p style="margin-top:8px"><b>Selling or giving the phone away?</b> Have it released first. Then remove your Google account (<span class="path">Settings › Accounts</span>) and reset the phone as normal.</p>
+          <p style="color:var(--muted);font-size:15px;margin-top:8px"><b>Last resort</b>, if that person can’t help: a factory reset from the phone’s <b>recovery menu</b>, started with the phone’s buttons (the steps differ by brand). It <b>erases everything</b> on the phone, including photos and chats, and removes Home Device. Afterwards the phone asks for the Google account that was on it, so you’ll need that account’s password.</p>
         </div>
       </div>
     </div>
@@ -403,6 +407,10 @@
     <details>
       <summary>Can apps still be removed after setup?</summary>
       <div class="ans">Yes. Removing apps is left switched on, so you can uninstall apps as normal. Only <b>Home Device</b> itself can’t be removed — and <b>no new apps</b> can be added, because the store is gone and installing from files is blocked.</div>
+    </details>
+    <details>
+      <summary>Can I add a Google account later?</summary>
+      <div class="ans">Yes. Adding and removing accounts works as normal (<span class="path">Settings › Accounts</span>). Keep a note of your Google password: you’ll need it if the phone is ever reset.</div>
     </details>
     <details>
       <summary>The pairing or activation step shows an error</summary>
